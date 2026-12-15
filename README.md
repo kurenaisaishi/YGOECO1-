@@ -1,0 +1,2 @@
+# YGOECO1-
+YAGPDBEC01抽籤用
